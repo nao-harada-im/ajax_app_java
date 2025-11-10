@@ -31,8 +31,6 @@ public class PostController {
     PostEntity post = new PostEntity();
     post.setContent(form.getContent());
     postRepository.insert(post);
-    System.out.println(post);
-
     PostEntity resultPost = postRepository.findById(post.getId());
     return ResponseEntity.ok(resultPost);
   }
